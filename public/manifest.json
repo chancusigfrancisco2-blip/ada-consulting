@@ -1,0 +1,23 @@
+{
+  "name": "Óptica Zoe - DoctorPad",
+  "short_name": "Óptica Zoe",
+  "description": "Sistema Integrado de Control de Historias Clínicas y Optometría para Óptica Zoe",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0d9488",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "DoctorPad Clinica",
+  "description": "Plataforma premium para gestión de historias clínicas de optometría y oftalmología, con escaneo inteligente de documentos asistido por IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
